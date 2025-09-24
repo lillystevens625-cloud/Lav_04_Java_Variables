@@ -4,7 +4,11 @@ public class Main {
         // ========== Integer Variables ==========
         int intOperandA = 10;
         int intOperandB = 4;
-        int intSum, intDifference, intProduct, intQuotient, intModulo;
+        int intSum;
+        int intDifference;
+        int intProduct;
+        int intQuotient;
+        int intModulo;
 
         intSum = intOperandA + intOperandB;
         intDifference = intOperandA - intOperandB;
